@@ -1,10 +1,10 @@
 # Welcome Friends!
 My name is Alyssa and here are some things about me:
 * Graduate from BYU-Idaho
-* I enjoy swimming, gaming, and coding
+* I enjoy swimming, dancing, and coding
+* Web developer
 
-### How to reach me
-Feel free to connect on [LinkedIn](www.linkedin.com/in/alyssa-k-7a9207206) and send me a message!
+Starting to work on some projects, stay tuned.
 
 <!--
 **lyssadk/lyssadk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
